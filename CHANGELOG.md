@@ -6,6 +6,14 @@ All notable changes to bib are recorded here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Zenodo concept DOI (`10.5281/zenodo.24503103`) on the README and in
+  `CITATION.cff`. v1.0.2 is `10.5281/zenodo.24503104`.
+- Home-page chip linking to GitHub issues for bug reports and feature
+  requests. The concept DOI is cited in the licence paragraph, not the
+  header.
+
 ### Changed
 
 - Public docs no longer name internal VM hosts. `branding.yaml` points at

@@ -2,8 +2,15 @@
 {% block title %}Home{% endblock %}
 {% block content %}
 
-<h1 class="home-title">{{ branding.full_name }}</h1>
-<p class="page-kicker">Visualise stellar evolution in your browser.</p>
+<div class="home-hero">
+  <div class="home-title-row">
+    <h1 class="home-title">{{ branding.full_name }}</h1>
+    {% if branding.source_url %}
+    <a class="home-chip" href="{{ branding.source_url }}/issues" target="_blank" rel="noopener">Issue or feature request</a>
+    {% endif %}
+  </div>
+  <p class="page-kicker">Visualise stellar evolution in your browser.</p>
+</div>
 <p class="prose">
   <strong>{{ branding.site_name }}</strong> is an accessible, configurable interface to the
   released
@@ -77,6 +84,8 @@
   {% if branding.source_url %}
   (<a href="{{ branding.source_url }}" target="_blank" rel="noopener">repository</a>)
   {% endif %}.
+  Cite the software via
+  <a href="https://doi.org/10.5281/zenodo.24503103" target="_blank" rel="noopener">doi:10.5281/zenodo.24503103</a>.
   Bundled filter curves come from the
   <a href="https://svo2.cab.inta-csic.es/theory/fps/" target="_blank" rel="noopener">Spanish
   Virtual Observatory Filter Profile Service</a> — cite Rodrigo, Solano &amp; Bayo
@@ -94,8 +103,8 @@
   First built with frontier generative-AI models and human verification in late 2026.
   Please report bugs — especially wrong numbers — as you would for any research tool.
   {% if branding.source_url %}
-  Open an issue on the
-  <a href="{{ branding.source_url }}" target="_blank" rel="noopener">project repository</a>.
+  Open an
+  <a href="{{ branding.source_url }}/issues" target="_blank" rel="noopener">issue or feature request</a>.
   {% endif %}
 </p>
 <p class="small muted">

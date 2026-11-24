@@ -47,6 +47,20 @@ def test_landing_carries_official_acknowledgements(client):
     assert "Byrne et al" in html
 
 
+def test_landing_has_issues_chip_not_in_nav(client):
+    home = client.get("/").text
+    assert 'class="home-chip"' in home
+    assert 'href="https://github.com/Lyalpha/bib/issues"' in home
+    assert "Issue or feature request" in home
+    assert "doi:10.5281/zenodo.24503103" in home
+    ssp = client.get("/ssp").text
+    assert 'class="home-chip"' not in ssp
+    assert 'class="site-nav"' in home
+    chip_at = home.index("home-chip")
+    nav_at = home.index("site-nav")
+    assert nav_at < chip_at
+
+
 def test_about_redirects_to_acknowledgement(client):
     response = client.get("/about", follow_redirects=False)
     assert response.status_code in (301, 307, 308)

@@ -474,7 +474,32 @@ details.phot-panel > summary .btn { margin-left: auto; flex-shrink: 0; }
 .ack-box .copy-btn { position: absolute; top: 0.5rem; right: 0.5rem; }
 
 .lede { font-size: 1.15rem; color: var(--brand-muted); max-width: 40rem; margin-top: 0.2rem; }
-.home-title { font-size: 2.4rem; margin-bottom: 0.25rem; }
+.home-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.2rem;
+  flex-wrap: wrap;
+}
+.home-title { font-size: 2.4rem; margin: 0.4em 0 0.25rem; }
+.home-chip {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--brand-border);
+  background: var(--brand-surface);
+  color: var(--brand-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.home-chip:hover {
+  color: var(--brand-text);
+  border-color: var(--brand-primary);
+  text-decoration: none;
+}
 .page-kicker { margin: 0.15rem 0 0.85rem; color: var(--brand-muted); max-width: 42rem; }
 .page-kicker.is-one-line { max-width: none; white-space: nowrap; }
 @media (max-width: 720px) { .page-kicker.is-one-line { white-space: normal; } }

@@ -365,8 +365,9 @@ Interactive OpenAPI (`/api/docs`, `/api/redoc`) is on by default. `/api` and
    tag if you can. Zenodo watches GitHub Releases (not git tags alone),
    reads `.zenodo.json`, and mints a version DOI plus a concept DOI. Do not
    add a CI job that POSTs to the Zenodo API — that duplicates the deposit.
-   After the first archive, paste the concept DOI into `CITATION.cff`
-   (`identifiers:`) and the README badge.
+   The concept DOI is already in `CITATION.cff` (`identifiers:`) and the
+   README badge; after each later archive, update the version `doi:` in
+   `CITATION.cff` to that release's Zenodo DOI.
 5. Re-run `science-regression.yml` (it also fires on the tag) and keep its
    summary with the release notes for an RNAAS-style companion paper.
 

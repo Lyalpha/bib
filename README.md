@@ -1,5 +1,7 @@
 # bib — BPASS-in-Browser
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24503103.svg)](https://doi.org/10.5281/zenodo.24503103)
+
 **bib** is a pedagogical web interface for exploring [BPASS](https://bpass.auckland.ac.nz)
 (Binary Population and Spectral Synthesis) results: interactive spectral energy
 distributions of simple stellar populations, synthetic photometry in standard or
@@ -126,11 +128,12 @@ Documentation sources live in `docs/` (`uv run mkdocs serve`).
 
 ## Source and citation
 
-The public repository is **<https://github.com/Lyalpha/bib>**. Tagging a
-release (`v*`) publishes a GitHub Release; once the repo is enabled at
-[Zenodo’s GitHub settings](https://zenodo.org/account/settings/github/),
-Zenodo archives that release from `.zenodo.json` and mints a DOI. Cite the
-software with `CITATION.cff` (and the DOI, after the first archive).
+The public repository is **<https://github.com/Lyalpha/bib>**. Cite the
+software with `CITATION.cff`. The concept DOI
+[10.5281/zenodo.24503103](https://doi.org/10.5281/zenodo.24503103) always
+resolves to the latest archived version; v1.0.2 is
+[10.5281/zenodo.24503104](https://doi.org/10.5281/zenodo.24503104). Later
+`v*` GitHub Releases are archived automatically.
 
 ## Licence
 
