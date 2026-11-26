@@ -31,7 +31,7 @@ dependencies = [
 bib = "bib.cli:main"
 
 [project.optional-dependencies]
-ops = ["sentry-sdk[fastapi]>=2.44"]
+ops = ["sentry-sdk[fastapi]>=2.44,<3"]
 prod = ["gunicorn>=23"]
 
 [dependency-groups]

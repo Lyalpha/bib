@@ -18,6 +18,8 @@ All notable changes to bib are recorded here. The format follows
 
 - Public docs no longer name internal VM hosts. `branding.yaml` points at
   the GitHub source. Tagged GitHub releases are the Zenodo deposit path.
+- Routine dependency refresh: GitHub Actions pins, and the Python lockfile
+  (sentry-sdk stays on 2.x; runtime stays Python 3.13).
 
 ## [1.0.2] — 2026-11-11
 
