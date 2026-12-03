@@ -23,6 +23,9 @@ site/
 # Unpublished paper sources (not part of the software dump)
 /paper/
 
+# Local operator notes (host monitoring, internal runbooks). Not for GitHub.
+/ops-private/
+
 # Data (raw BPASS downloads and scratch artefacts live outside git)
 /data/raw/
 /data/scratch/

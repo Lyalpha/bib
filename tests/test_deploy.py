@@ -116,7 +116,7 @@ def test_deploy_script_keeps_admin_role_out_of_app_env():
 
 def test_rsync_exclude_keeps_secrets_and_raw_data_off_the_server():
     text = RSYNC_EXCLUDE.read_text()
-    for name in (".venv", ".env", "data/raw/", "*.tar.gz", "paper/"):
+    for name in (".venv", ".env", "data/raw/", "*.tar.gz", "paper/", "ops-private/"):
         assert name in text
 
 

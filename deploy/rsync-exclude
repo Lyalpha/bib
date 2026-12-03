@@ -10,6 +10,7 @@ site
 .env
 .env.*
 paper/
+ops-private/
 .agent
 .idea
 .vscode
