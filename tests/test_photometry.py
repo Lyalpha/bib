@@ -7,6 +7,8 @@ energy-detector tag does not change it.
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 import pytest
 
@@ -38,6 +40,33 @@ def box_filter(lo: float, hi: float, n: int = 200, detector: str = "photon") -> 
         transmission=np.ones(n),
         detector_type=detector,
     )
+
+
+@pytest.mark.parametrize(
+    "name",
+    ["euclid.vis", "euclid.y", "euclid.j", "euclid.h", "roman.f062", "roman.f146", "roman.f213"],
+)
+def test_euclid_and_roman_curves_are_zero_mag_on_a_flat_source(name):
+    """Peak-normalised SVO curves still null a 3631 Jy source (scale cancels)."""
+    table = np.loadtxt(
+        Path(__file__).resolve().parents[1] / "data" / "filters" / f"{name}.csv",
+        delimiter=",",
+        skiprows=1,
+    )
+    curve = FilterCurve(
+        name=name,
+        display_name=name,
+        wavelength=table[:, 0],
+        transmission=table[:, 1],
+        detector_type="photon",
+        group="Euclid" if name.startswith("euclid.") else "Roman",
+    )
+    pad = 50.0
+    wl = np.linspace(curve.wavelength[0] - pad, curve.wavelength[-1] + pad, 12000)
+    result = ab_magnitude(wl, ab_flat_sed(wl), curve)
+    assert result.coverage == pytest.approx(1.0)
+    assert result.ab_mag == pytest.approx(0.0, abs=1e-4)
+    assert curve.wavelength[0] < result.lambda_eff < curve.wavelength[-1]
 
 
 @pytest.mark.parametrize("detector", ["photon", "energy"])

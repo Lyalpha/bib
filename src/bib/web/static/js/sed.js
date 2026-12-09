@@ -24,7 +24,7 @@ const css = (name) =>
 
 const PIN_COLORS = ["#ffb454", "#7ed4a5", "#e08bff", "#ff7d94", "#5fd3e8", "#c9d45e", "#f0a3ff"];
 const C_A_S = 2.99792458e18; // Å/s — ν (Hz) = C_A_S / λ(Å)
-const GROUP_ORDER = ["JWST", "HST", "LSST", "Gaia", "2MASS", "SDSS", "Johnson-Cousins", "GALEX"];
+const GROUP_ORDER = ["JWST", "Roman", "Euclid", "HST", "LSST", "Gaia", "2MASS", "SDSS", "Johnson-Cousins", "GALEX"];
 
 // Vacuum rest wavelengths (Å). Observer-frame position is λ_rest × (1+z).
 const LYMAN_SERIES = [

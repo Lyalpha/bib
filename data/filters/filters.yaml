@@ -45,6 +45,42 @@ cousins.r:
   source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
     2012), https://svo2.cab.inta-csic.es/theory/fps/
   svo_id: Generic/Cousins.R
+euclid.h:
+  detector_type: photon
+  display_name: Euclid NISP H
+  facility: Euclid/NISP
+  group: Euclid
+  n_points: 588
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Euclid/NISP.H
+euclid.j:
+  detector_type: photon
+  display_name: Euclid NISP J
+  facility: Euclid/NISP
+  group: Euclid
+  n_points: 470
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Euclid/NISP.J
+euclid.vis:
+  detector_type: photon
+  display_name: Euclid VIS
+  facility: Euclid/VIS
+  group: Euclid
+  n_points: 551
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Euclid/VIS.vis
+euclid.y:
+  detector_type: photon
+  display_name: Euclid NISP Y
+  facility: Euclid/NISP
+  group: Euclid
+  n_points: 313
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Euclid/NISP.Y
 gaia.bp:
   detector_type: photon
   display_name: Gaia BP
@@ -297,6 +333,78 @@ lsst.z:
   source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
     2012), https://svo2.cab.inta-csic.es/theory/fps/
   svo_id: LSST/LSST.z
+roman.f062:
+  detector_type: photon
+  display_name: Roman WFI F062
+  facility: Roman/WFI
+  group: Roman
+  n_points: 68
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F062
+roman.f087:
+  detector_type: photon
+  display_name: Roman WFI F087
+  facility: Roman/WFI
+  group: Roman
+  n_points: 60
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F087
+roman.f106:
+  detector_type: photon
+  display_name: Roman WFI F106
+  facility: Roman/WFI
+  group: Roman
+  n_points: 73
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F106
+roman.f129:
+  detector_type: photon
+  display_name: Roman WFI F129
+  facility: Roman/WFI
+  group: Roman
+  n_points: 88
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F129
+roman.f146:
+  detector_type: photon
+  display_name: Roman WFI F146
+  facility: Roman/WFI
+  group: Roman
+  n_points: 241
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F146
+roman.f158:
+  detector_type: photon
+  display_name: Roman WFI F158
+  facility: Roman/WFI
+  group: Roman
+  n_points: 107
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F158
+roman.f184:
+  detector_type: photon
+  display_name: Roman WFI F184
+  facility: Roman/WFI
+  group: Roman
+  n_points: 96
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F184
+roman.f213:
+  detector_type: photon
+  display_name: Roman WFI F213
+  facility: Roman/WFI
+  group: Roman
+  n_points: 107
+  source: SVO Filter Profile Service (Rodrigo & Solano 2020; Rodrigo, Solano & Bayo
+    2012), https://svo2.cab.inta-csic.es/theory/fps/
+  svo_id: Roman/WFI.F213
 sdss.g:
   detector_type: photon
   display_name: SDSS g

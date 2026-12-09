@@ -18,6 +18,8 @@ from bib.science.sed import decode_f64, encode_f64
 # Photometry table / API listing: mission sets first, λ only within a set.
 FILTER_GROUP_ORDER = (
     "JWST",
+    "Roman",
+    "Euclid",
     "HST",
     "LSST",
     "Gaia",

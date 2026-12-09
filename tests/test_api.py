@@ -193,17 +193,57 @@ def test_colours_cross_validate_photometry(api_client, demo_population):
 def test_filters_bundled(api_client):
     filters = api_client.get("/api/v1/filters").json()
     names = {f["name"] for f in filters}
-    assert {"sdss.g", "sdss.r", "2mass.j"} <= names
+    assert {
+        "sdss.g",
+        "sdss.r",
+        "2mass.j",
+        "euclid.vis",
+        "euclid.h",
+        "roman.f062",
+        "roman.f213",
+    } <= names
     groups = [f["group"] for f in filters]
     first_jwst = groups.index("JWST")
     first_galex = groups.index("GALEX")
-    assert first_jwst < groups.index("HST") < groups.index("LSST") < first_galex
+    assert (
+        first_jwst
+        < groups.index("Roman")
+        < groups.index("Euclid")
+        < groups.index("HST")
+        < groups.index("LSST")
+        < first_galex
+    )
+    roman = [f["name"] for f in filters if f["group"] == "Roman"]
+    assert roman.index("roman.f062") < roman.index("roman.f213")
     curve = api_client.get("/api/v1/filters/sdss.g/curve").json()
     assert len(curve["wavelength"]) == len(curve["transmission"])
     assert max(curve["transmission"]) == pytest.approx(1.0, abs=1e-3)
     galex = api_client.get("/api/v1/filters/galex.fuv/curve").json()
     assert max(galex["transmission"]) == pytest.approx(1.0, abs=1e-3)
     assert api_client.get("/api/v1/filters/nosuch/curve").status_code == 404
+
+
+def test_euclid_and_roman_photometry(api_client, demo_population):
+    """New imaging sets sit on the SED and return finite absolute AB magnitudes."""
+    names = ["euclid.vis", "euclid.y", "euclid.j", "euclid.h", "roman.f062", "roman.f213"]
+    body = api_client.get(
+        "/api/v1/photometry",
+        params={
+            "population_id": demo_population["id"],
+            "log_age": 9.0,
+            "filters": ",".join(names),
+        },
+    ).json()
+    rows = {row["filter"]: row for row in body["photometry"]}
+    assert set(rows) == set(names)
+    ordered = list(rows)
+    assert ordered.index("roman.f062") < ordered.index("roman.f213") < ordered.index("euclid.vis")
+    assert ordered.index("euclid.vis") < ordered.index("euclid.h")
+    for name, row in rows.items():
+        assert row["group"] == ("Euclid" if name.startswith("euclid.") else "Roman")
+        assert row["ab_mag"] is not None
+        assert row["coverage"] == pytest.approx(1.0, abs=1e-6)
+        assert 4000.0 < row["lambda_eff"] < 25000.0
 
 
 def test_sed_redshift_observer_frame(api_client, demo_population):

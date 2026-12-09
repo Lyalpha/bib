@@ -15,8 +15,8 @@ abstract: >-
   dust extinction within each law's validity window, redshifting with flat
   ΛCDM distances, and optional IGM attenuation (Inoue et al. 2014;
   Madau 1995), with per-filter flags stating what was applied.
-version: 1.0.2
-date-released: "2026-11-11"
+version: 1.1.0
+date-released: "2026-12-09"
 doi: 10.5281/zenodo.24503104
 identifiers:
   - type: doi

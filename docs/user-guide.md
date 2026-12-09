@@ -48,7 +48,8 @@ the operator's view of the two explorers.
    redshifts** shows every pin at the live z (IGM is recomputed at that z
    if the pin had it on). Dust and mass stay as pinned. Photometry stays
    on the live SSP.
-8. **Filters** — overlay bundled transmission curves; the photometry table
+8. **Filters** — overlay bundled transmission curves, including Euclid
+   (VIS and NISP Y, J, H) and the Roman WFI imaging set; the photometry table
    lists absolute AB magnitudes (D_L = 10 pc) for the live SED and every
    pinned SED. **Upload custom filter** accepts two-column ASCII
    (wavelength [Å], transmission); dense curves are downsampled to ~2000

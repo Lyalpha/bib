@@ -6,10 +6,20 @@ All notable changes to bib are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-09
+
+Euclid and Roman photometry, plus the notes accumulated since 1.0.2.
+
 ### Added
 
+- SSP Explorer and the photometry API include the Euclid imaging set
+  (VIS, NISP Y, J and H) and the Roman WFI imaging set (F062, F087, F106,
+  F129, F146, F158, F184, F213). Curves come from the SVO Filter Profile
+  Service and are peak-normalised like the other bundled filters. Roman
+  profiles are the SVO effective-area curves.
 - Zenodo concept DOI (`10.5281/zenodo.24503103`) on the README and in
-  `CITATION.cff`. v1.0.2 is `10.5281/zenodo.24503104`.
+  `CITATION.cff`. v1.0.2 is `10.5281/zenodo.24503104`. The version DOI in
+  `CITATION.cff` stays on that 1.0.2 record until 1.1.0 is archived.
 - Home-page chip linking to GitHub issues for bug reports and feature
   requests. The concept DOI is cited in the licence paragraph, not the
   header.
@@ -18,6 +28,8 @@ All notable changes to bib are recorded here. The format follows
 
 - Public docs no longer name internal VM hosts. `branding.yaml` points at
   the GitHub source. Tagged GitHub releases are the Zenodo deposit path.
+- Unpublished paper sources and local operator runbooks stay out of git
+  and off deploy rsync.
 - Routine dependency refresh: GitHub Actions pins, and the Python lockfile
   (sentry-sdk stays on 2.x; runtime stays Python 3.13).
 
